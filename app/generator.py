@@ -1,6 +1,5 @@
 import random
 import string
-from typing import Tuple
 
 
 class Generator:
@@ -9,9 +8,10 @@ class Generator:
     def __init__(self):
         self.adjectives = ['Крутой', 'Быстрый', 'Тихий', 'Громкий', 'Смелый',
                            'Умный', 'Дикий', 'Милый', 'Злой', 'Добрый',
-                           'Весёлый', 'Грустный', 'Храбрый', 'Ловкий']
+                           'Весёлый', 'Грустный', 'Храбрый', 'Ловкий', 'Сильный']
         self.nouns = ['Тигр', 'Орёл', 'Волк', 'Лис', 'Дракон', 'Феникс',
-                      'Медведь', 'Сокол', 'Кот', 'Пёс', 'Лев', 'Пантера']
+                      'Медведь', 'Сокол', 'Кот', 'Пёс', 'Лев', 'Пантера',
+                      'Ястреб', 'Дельфин', 'Конь']
 
     def generate_nickname(self) -> str:
         """Генерирует случайный ник"""
@@ -27,6 +27,6 @@ class Generator:
             chars += '!@#$%^&*()_+-=[]{}|;:,.<>?'
         return ''.join(random.choice(chars) for _ in range(length))
 
-    def generate_both(self, length: int = 12, use_special: bool = True) -> Tuple[str, str]:
+    def generate_both(self, length: int = 12, use_special: bool = True) -> tuple:
         """Генерирует и ник, и пароль"""
         return self.generate_nickname(), self.generate_password(length, use_special)

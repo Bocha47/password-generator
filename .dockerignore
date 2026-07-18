@@ -1,32 +1,9 @@
-# Python
-__pycache__/
-*.py[cod]
-*.so
-.Python
-*.egg-info/
-dist/
-build/
-
-# Git
-.git/
+__pycache__
+*.pyc
+.git
 .gitignore
-.github/
-
-# Docker
-Dockerfile
-.dockerignore
-docker-compose.yml
-
-# IDE
-.idea/
-.vscode/
-*.swp
-*.swo
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Logs
+README.md
+.idea
+.vscode
 *.log
 *.out
